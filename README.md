@@ -4,7 +4,7 @@ golint is a tool to manage and run golangci-lint binaries.
 
 It automatically downloads and caches the specified version of golangci-lint, then executes it with the provided arguments.
 
-### Usage
+### Usage
 
 ```
 go run github.com/lzap/golint@latest run
